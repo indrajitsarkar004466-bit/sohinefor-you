@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💍 For Sohine 💍</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;1,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--dp:#c2185b;--md:#e91e8c;--lt:#f8bbd0;--pale:#fce4ec;--rose:#ff4081}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:linear-gradient(135deg,#fce4ec 0%,#f8bbd0 45%,#fce4ec 100%);min-height:100vh;font-family:'Nunito',sans-serif;overflow-x:hidden;cursor:url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='30' height='30'><text y='22' font-size='22'>💖</text></svg>") 15 15,auto}
+
+  #rain{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden}
+  .drop{position:absolute;top:-50px;animation:fall linear infinite;opacity:.7;user-select:none}
+  @keyframes fall{0%{transform:translateY(-50px) rotate(0);opacity:0}10%{opacity:.8}90%{opacity:.8}100%{transform:translateY(110vh) rotate(360deg);opacity:0}}
+
+  .stk{position:fixed;font-size:32px;animation:flt 6s ease-in-out infinite;z-index:1;pointer-events:none}
+  @keyframes flt{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-18px) rotate(5deg)}}
+
+  .wrap{position:relative;z-index:2;max-width:680px;margin:0 auto;padding:24px 18px 60px}
+
+  .hdr{text-align:center;padding:36px 16px 16px;animation:dn 1.2s ease both}
+  @keyframes dn{from{opacity:0;transform:translateY(-36px)}to{opacity:1;transform:none}}
+  .crown{font-size:50px;animation:pulse 2s infinite;display:block}
+  @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.14)}}
+  .hdr h1{font-family:'Great Vibes',cursive;font-size:clamp(2.5rem,8vw,4rem);color:var(--dp);text-shadow:2px 2px 8px rgba(194,24,91,.2);margin:8px 0 4px}
+  .hdr .sub{font-family:'Playfair Display',serif;font-size:.93rem;color:#ad1457;letter-spacing:1px}
+
+  .card{background:rgba(255,255,255,.87);backdrop-filter:blur(12px);border:2px solid rgba(244,143,177,.4);border-radius:26px;padding:26px 24px;box-shadow:0 8px 36px rgba(233,30,140,.1);margin-bottom:22px;animation:up 1s ease both}
+  @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+
+  .div{display:flex;align-items:center;gap:10px;margin:16px 0}
+  .div hr{flex:1;border:none;border-top:2px solid #f48fb1}
+
+  /* ── QUESTIONS ── */
+  #q-section{display:none}
+  .q-card{text-align:center;animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both}
+  @keyframes popIn{from{opacity:0;transform:scale(.7)}to{opacity:1;transform:scale(1)}}
+  .q-count{font-size:.78rem;font-weight:700;color:#ad1457;text-transform:uppercase;letter-spacing:2px;margin-bottom:16px}
+  .q-emoji{font-size:56px;display:block;margin:0 auto 14px;animation:pulse 2s infinite}
+  .q-text{font-family:'Playfair Display',serif;font-size:clamp(1.15rem,4vw,1.5rem);color:#5d1a2a;font-style:italic;line-height:1.5;margin-bottom:28px}
+  .ans-wrap{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .yes-btn{background:linear-gradient(135deg,#e91e63,#c2185b);color:#fff;border:none;padding:14px 44px;border-radius:50px;font-family:'Great Vibes',cursive;font-size:1.9rem;cursor:pointer;box-shadow:0 6px 22px rgba(233,30,100,.35);transition:all .25s}
+  .yes-btn:hover{transform:scale(1.1) translateY(-3px)}
+  .no-btn{background:linear-gradient(135deg,#fce4ec,#f8bbd0);color:#c2185b;border:2px solid #f48fb1;padding:12px 36px;border-radius:50px;font-family:'Great Vibes',cursive;font-size:1.6rem;cursor:pointer;transition:all .25s}
+  .answered{display:flex;flex-direction:column;align-items:center;gap:6px;animation:popIn .5s ease both}
+  .tick{font-size:52px}
+  .ans-label{font-family:'Great Vibes',cursive;font-size:1.6rem;color:#1b8a2e}
+  .hearts-prog{display:flex;gap:6px;justify-content:center;margin-bottom:20px}
+  .heart-dot{font-size:20px;opacity:.25;transition:opacity .4s,transform .4s}
+  .heart-dot.done{opacity:1;transform:scale(1.25)}
+
+  /* ── PROPOSAL ── */
+  #prop{display:none;text-align:center}
+  #prop h2{font-family:'Great Vibes',cursive;font-size:clamp(2rem,7vw,3.4rem);color:var(--dp);margin-bottom:12px}
+  .ring{font-size:74px;display:block;margin:7px auto;animation:rb 1.2s ease infinite alternate}
+  @keyframes rb{from{transform:scale(1) rotate(-8deg)}to{transform:scale(1.18) rotate(8deg)}}
+  .wish{font-family:'Playfair Display',serif;font-size:.97rem;color:#5d1a2a;line-height:1.9;margin:16px 0 22px;font-style:italic}
+  .final-yes{background:linear-gradient(135deg,#e91e63,#c2185b);color:#fff;border:none;padding:15px 50px;border-radius:50px;font-family:'Great Vibes',cursive;font-size:1.9rem;cursor:pointer;box-shadow:0 8px 26px rgba(233,30,100,.36);margin:8px 10px;transition:all .28s;display:inline-block}
+  .final-yes:hover{transform:scale(1.1) translateY(-4px)}
+  .final-no{background:linear-gradient(135deg,#fce4ec,#f8bbd0);color:#c2185b;border:2px solid #f48fb1;padding:13px 34px;border-radius:50px;font-family:'Great Vibes',cursive;font-size:1.45rem;cursor:pointer;position:fixed;z-index:9999;display:none}
+
+  /* ── FINAL ── */
+  #fin{display:none;text-align:center;animation:up 1s ease both}
+  #fin h2{font-family:'Great Vibes',cursive;font-size:clamp(2.3rem,8vw,3.9rem);color:var(--dp);margin-bottom:12px}
+  .hbig{font-size:42px;letter-spacing:7px;margin:13px 0}
+  .finmsg{font-family:'Playfair Display',serif;font-size:.97rem;color:#6a1039;line-height:1.9;margin-bottom:18px;font-style:italic}
+  .cp{position:fixed;pointer-events:none;z-index:9999;animation:cf 2.5s ease-in forwards}
+  @keyframes cf{0%{transform:translateY(-20px) rotate(0);opacity:1}100%{transform:translateY(100vh) rotate(720deg);opacity:0}}
+  .heart-burst{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);font-size:120px;z-index:500;pointer-events:none;animation:burst .8s ease forwards}
+  @keyframes burst{0%{opacity:1;transform:translate(-50%,-50%) scale(0)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.4)}100%{opacity:0;transform:translate(-50%,-50%) scale(2)}}
+</style>
+</head>
+<body>
+
+<div id="rain"></div>
+<div class="stk" style="top:6%;left:2%;animation-delay:0s">💌</div>
+<div class="stk" style="top:20%;right:3%;animation-delay:1s">🌹</div>
+<div class="stk" style="top:50%;left:1%;animation-delay:2s">🦋</div>
+<div class="stk" style="top:68%;right:2%;animation-delay:.5s">🌸</div>
+<div class="stk" style="top:82%;left:4%;animation-delay:1.5s">💐</div>
+<div class="stk" style="top:90%;right:4%;animation-delay:3s">✨</div>
+
+<div class="wrap">
+
+  <!-- HEADER -->
+  <div class="hdr">
+    <span class="crown">👑</span>
+    <h1>Meri Jaan, Sohine</h1>
+    <p class="sub">— Indrajit ka Dil Bol Raha Hai —</p>
+  </div>
+
+  <!-- START BUTTON -->
+  <div class="card" id="start-card" style="animation-delay:.3s;text-align:center">
+    <p style="font-family:'Playfair Display',serif;font-size:1rem;color:#5d1a2a;font-style:italic;margin-bottom:18px">
+      Sohine, teri aankhon mein ek sawaal hai mera... 🌹<br>Kya tum jawab dogi?
+    </p>
+    <button onclick="startQuestions()" style="background:linear-gradient(135deg,var(--dp),#880e4f);color:#fff;border:none;padding:13px 42px;border-radius:50px;font-family:'Great Vibes',cursive;font-size:1.65rem;cursor:pointer;box-shadow:0 6px 22px rgba(194,24,91,.3);transition:all .28s" onmouseover="this.style.transform='scale(1.07) translateY(-3px)'" onmouseout="this.style.transform='none'">Haan, Poochho 💕</button>
+  </div>
+
+  <!-- QUESTIONS -->
+  <div id="q-section">
+    <div class="card q-card" id="q-card">
+      <div class="hearts-prog" id="hearts-prog"></div>
+      <div id="q-content"></div>
+    </div>
+  </div>
+
+  <!-- PROPOSAL -->
+  <div class="card" id="prop">
+    <h2>💍 Sohine... 💍</h2>
+    <span class="ring">💍</span>
+    <p class="wish">
+      Jab se tumhe dekha —<br>
+      dil ne jaana pyaar kya hota hai. 🌹<br><br>
+      Teri hansi meri subah,<br>
+      teri yaad meri raat. 💗<br><br>
+      Main <strong>Indrajit</strong>, poori zindagi ke liye poochna chahta hoon —
+    </p>
+    <div class="div"><hr><span>🌹</span><hr></div>
+    <p style="font-family:'Great Vibes',cursive;font-size:2rem;color:var(--dp);margin-bottom:20px">Will You Marry Me? 💍</p>
+    <div>
+      <button class="final-yes" onclick="sayYes()">💖 Haan, Haan, HAAN! 💖</button>
+      <button class="final-no" id="finalNo" onmouseover="moveNo()" onclick="moveNo()">Nahi... 🤭</button>
+    </div>
+    <p style="font-size:.76rem;color:#f48fb1;margin-top:18px;font-style:italic">(No wala button pakad ke dekho 😏)</p>
+  </div>
+
+  <!-- FINAL -->
+  <div class="card" id="fin">
+    <h2>🎊 Shukriya Meri Jaan! 🎊</h2>
+    <span class="ring">💍</span>
+    <div class="hbig">💖 🌹 💕 ✨ 💗</div>
+    <p class="finmsg">
+      Tumne meri duniya roshan kar di! 🌟<br><br>
+      Promise karta hoon —<br>
+      Har subah, har raat, har pal saath. 🌹<br><br>
+      <strong>Indrajit + Sohine = Forever 💕</strong>
+    </p>
+    <p style="font-family:'Great Vibes',cursive;font-size:2.2rem;color:var(--dp)">Indrajit 💕 Sohine</p>
+    <p style="color:#ad1457;margin-top:8px;font-size:.86rem">Forever & Always 🌹</p>
+  </div>
+
+</div>
+
+<script>
+  // ── RAIN ──
+  const emojis=['💖','🌹','💕','🌸','💗','✨','💌','🦋','💘','🌺','💝'];
+  const rain=document.getElementById('rain');
+  for(let i=0;i<28;i++){
+    const d=document.createElement('div');d.className='drop';
+    d.textContent=emojis[~~(Math.random()*emojis.length)];
+    d.style.cssText=`left:${Math.random()*100}vw;font-size:${16+Math.random()*13}px;animation-duration:${5+Math.random()*7}s;animation-delay:${Math.random()*8}s`;
+    rain.appendChild(d);
+  }
+
+  // ── QUESTIONS ──
+  const questions=[
+    {emoji:'🤔💭',text:'Do you think about me sometimes?'},
+    {emoji:'😊💫',text:'Do I make you smile?'},
+    {emoji:'💫✨',text:'Do you feel something special?'},
+    {emoji:'🌹💍',text:'Can we stay together forever?'},
+    {emoji:'❤️👰',text:'Will you be mine forever, Sohine?'},
+  ];
+  let current=0;
+
+  function startQuestions(){
+    document.getElementById('start-card').style.display='none';
+    document.getElementById('q-section').style.display='block';
+    buildHearts();
+    showQ(0);
+    document.getElementById('q-section').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+
+  function buildHearts(){
+    const hp=document.getElementById('hearts-prog');
+    hp.innerHTML='';
+    questions.forEach((_,i)=>{
+      const s=document.createElement('span');
+      s.className='heart-dot';s.id='hd'+i;s.textContent='💖';
+      hp.appendChild(s);
+    });
+  }
+
+  function showQ(idx){
+    const q=questions[idx];
+    document.getElementById('q-content').innerHTML=`
+      <p class="q-count">Question ${idx+1} of ${questions.length}</p>
+      <span class="q-emoji">${q.emoji}</span>
+      <p class="q-text">"${q.text}"</p>
+      <div class="ans-wrap" id="ansWrap">
+        <button class="yes-btn" onclick="answer()">YES ❤️</button>
+        <button class="no-btn" id="noBtn" onmouseover="escNo()" onclick="escNo()">NO 🙈</button>
+      </div>`;
+    const card=document.getElementById('q-card');
+    card.style.animation='none';card.offsetHeight;
+    card.style.animation='popIn .6s cubic-bezier(.34,1.56,.64,1) both';
+  }
+
+  function escNo(){
+    const nb=document.getElementById('noBtn');
+    if(!nb)return;
+    nb.style.position='fixed';nb.style.zIndex=9999;
+    nb.style.left=Math.max(10,Math.random()*(window.innerWidth-nb.offsetWidth-10))+'px';
+    nb.style.top=Math.max(10,Math.random()*(window.innerHeight-nb.offsetHeight-10))+'px';
+  }
+
+  function answer(){
+    document.getElementById('hd'+current).classList.add('done');
+    const nb=document.getElementById('noBtn');
+    if(nb){nb.style.position='relative';nb.style.left='';nb.style.top='';}
+    document.getElementById('ansWrap').innerHTML=`
+      <div class="answered"><span class="tick">✅</span><span class="ans-label">YES ❤️</span></div>`;
+    const burst=document.createElement('div');
+    burst.className='heart-burst';burst.textContent='💖';
+    document.body.appendChild(burst);
+    setTimeout(()=>burst.remove(),900);
+    current++;
+    if(current<questions.length) setTimeout(()=>showQ(current),1100);
+    else setTimeout(showProposal,1200);
+  }
+
+  function showProposal(){
+    document.getElementById('q-section').style.display='none';
+    const p=document.getElementById('prop');p.style.display='block';
+    const fn=document.getElementById('finalNo');fn.style.display='inline-block';
+    fn.style.position='fixed';
+    fn.style.left=Math.random()*(window.innerWidth-140)+'px';
+    fn.style.top=Math.random()*(window.innerHeight-56)+'px';
+    p.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+
+  function moveNo(){
+    const nb=document.getElementById('finalNo');
+    nb.style.left=Math.max(10,Math.random()*(window.innerWidth-nb.offsetWidth-10))+'px';
+    nb.style.top=Math.max(10,Math.random()*(window.innerHeight-nb.offsetHeight-10))+'px';
+  }
+
+  function sayYes(){
+    document.getElementById('prop').style.display='none';
+    document.getElementById('finalNo').style.display='none';
+    const f=document.getElementById('fin');f.style.display='block';
+    f.scrollIntoView({behavior:'smooth',block:'start'});
+    boom();
+    for(let i=0;i<20;i++) setTimeout(()=>{
+      const d=document.createElement('div');d.className='drop';d.textContent='💍';
+      d.style.cssText=`left:${Math.random()*100}vw;font-size:26px;animation-duration:3s;animation-delay:0s`;
+      rain.appendChild(d);setTimeout(()=>d.remove(),3200);
+    },i*120);
+  }
+
+  function boom(){
+    const cols=['#e91e8c','#f48fb1','#ff4081','#ffd700','#c2185b','#ff80ab'];
+    for(let i=0;i<90;i++) setTimeout(()=>{
+      const c=document.createElement('div');c.className='cp';
+      Object.assign(c.style,{left:Math.random()*100+'vw',top:'-18px',background:cols[~~(Math.random()*cols.length)],borderRadius:Math.random()>.5?'50%':'3px',width:(8+Math.random()*10)+'px',height:(8+Math.random()*10)+'px',animationDuration:(2+Math.random()*2)+'s'});
+      document.body.appendChild(c);setTimeout(()=>c.remove(),4500);
+    },i*36);
+  }
+</script>
+</body>
+</html>
